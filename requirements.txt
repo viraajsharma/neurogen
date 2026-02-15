@@ -21,3 +21,4 @@ tqdm==4.65.0
 # Optional: Jupyter Notebooks
 jupyter==1.0.0
 ipykernel==6.23.1
+hypothesis==6.112.2
